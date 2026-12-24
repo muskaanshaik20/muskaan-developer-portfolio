@@ -4,104 +4,160 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Muskaan Shaik - Aspiring Python Full Stack Developer portfolio">
     <title>Muskaan Shaik | Developer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <nav class="navbar">
-            <a href="#" class="logo">Muskaan<span>.</span></a>
-
-            <ul class="nav-links">
+    <header class="header">
+        <nav class="navbar container">
+            <a class="logo" href="#home">muskaan<span>.</span></a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">☰</button>
+            <ul class="nav-links" id="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a class="nav-contact" href="#contact">Let's Talk ↗</a></li>
             </ul>
         </nav>
     </header>
 
-    <section id="home" class="hero">
-        <p class="welcome">WELCOME TO MY PORTFOLIO</p>
-        <h1>Hi, I'm <span>Muskaan Shaik</span></h1>
-        <h2>Aspiring Python Full Stack Developer</h2>
-        <p>
-            I love learning new technologies and building
-            practical applications using Python and web technologies.
-        </p>
-        <div class="hero-buttons">
-            <a href="#projects" class="btn">View My Projects</a>
-            <a href="#contact" class="btn outline">Contact Me</a>
-        </div>
-    </section>
-
-    <section id="about" class="section">
-        <h2>About <span>Me</span></h2>
-        <p>
-            I am a recent graduate passionate about software development.
-            Currently learning Python Full Stack Development, Generative AI
-            and Microsoft Azure Cloud. My goal is to become a skilled
-            software developer and build useful real-world applications.
-        </p>
-    </section>
-
-    <section id="skills" class="section">
-        <h2>My <span>Skills</span></h2>
-        <div class="skills-grid">
-            <div class="skill">Python</div>
-            <div class="skill">HTML</div>
-            <div class="skill">CSS</div>
-            <div class="skill">JavaScript</div>
-            <div class="skill">SQL</div>
-            <div class="skill">Git & GitHub</div>
-            <div class="skill">Azure</div>
-            <div class="skill">GenAI</div>
-        </div>
-    </section>
-
-    <section id="projects" class="section">
-        <h2>My <span>Projects</span></h2>
-
-        <div class="projects-grid">
-            <div class="project-card">
-                <h3>Python Calculator</h3>
-                <p>A simple calculator built using Python.</p>
-                <a href="https://github.com/muskaanshaik20/python-calculator" target="_blank">View Project →</a>
+    <main>
+        <section class="hero container" id="home">
+            <div class="hero-content">
+                <div class="availability"><span></span> OPEN TO OPPORTUNITIES</div>
+                <p class="eyebrow">HELLO, I'M MUSKAAN SHAik</p>
+                <h1>Building ideas<br>into <span>digital reality.</span></h1>
+                <h2>Aspiring Python Full Stack Developer</h2>
+                <p class="hero-description">
+                    I'm a recent graduate passionate about Python, web development
+                    and emerging technologies. I enjoy learning, solving problems
+                    and creating practical applications.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="button primary">Explore My Work ↗</a>
+                    <a href="#contact" class="button secondary">Get In Touch</a>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://github.com/muskaanshaik20" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                    <span>•</span>
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                </div>
             </div>
-
-            <div class="project-card">
-                <h3>Student Management System</h3>
-                <p>A Python project to manage student information.</p>
-                <a href="https://github.com/muskaanshaik20/student-management-system" target="_blank">View Project →</a>
+            <div class="hero-visual">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="hero-symbol">&lt;/&gt;</div>
+                <div class="floating-tag tag-one">Python</div>
+                <div class="floating-tag tag-two">Web Development</div>
+                <div class="floating-tag tag-three">Learning GenAI</div>
             </div>
+            <a href="#about" class="scroll-hint">SCROLL TO EXPLORE ↓</a>
+        </section>
 
-            <div class="project-card">
-                <h3>Python To-Do List</h3>
-                <p>A task management application using Python.</p>
-                <a href="https://github.com/muskaanshaik20/python-todo-list" target="_blank">View Project →</a>
+        <section class="section container" id="about">
+            <div class="section-heading">
+                <p class="eyebrow">GET TO KNOW ME</p>
+                <h2>A little <span>about me.</span></h2>
             </div>
+            <div class="about-card">
+                <div class="about-mark">M<span>.</span></div>
+                <div>
+                    <h3>Curious mind. Growing developer.</h3>
+                    <p>
+                        I am a recent graduate working towards a career in software
+                        development. I am building my foundation in Python Full Stack
+                        Development while exploring Generative AI and Microsoft Azure.
+                        I believe in learning by building projects and improving
+                        a little every day.
+                    </p>
+                    <div class="about-details">
+                        <div><span>FOCUS</span><strong>Full Stack Development</strong></div>
+                        <div><span>LEARNING</span><strong>Python · GenAI · Azure</strong></div>
+                        <div><span>GOAL</span><strong>Software Developer</strong></div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-            <div class="project-card">
-                <h3>Weather Application</h3>
-                <p>A Python application that displays weather information.</p>
-                <a href="https://github.com/muskaanshaik20/python-weather-app" target="_blank">View Project →</a>
+        <section class="section container" id="skills">
+            <div class="section-heading">
+                <p class="eyebrow">WHAT I WORK WITH</p>
+                <h2>My technical <span>toolkit.</span></h2>
+                <p class="section-description">Technologies I'm learning and using to build my projects.</p>
             </div>
+            <div class="skills-grid">
+                <div class="skill-card"><span>01</span><h3>Python</h3><p>Programming fundamentals</p></div>
+                <div class="skill-card"><span>02</span><h3>HTML & CSS</h3><p>Web page structure and styling</p></div>
+                <div class="skill-card"><span>03</span><h3>JavaScript</h3><p>Interactive web experiences</p></div>
+                <div class="skill-card"><span>04</span><h3>SQL</h3><p>Database fundamentals</p></div>
+                <div class="skill-card"><span>05</span><h3>Git & GitHub</h3><p>Version control and repositories</p></div>
+                <div class="skill-card"><span>06</span><h3>Azure & GenAI</h3><p>Exploring cloud and AI technologies</p></div>
+            </div>
+        </section>
+
+        <section class="section container" id="projects">
+            <div class="section-heading">
+                <p class="eyebrow">SOME THINGS I'VE BUILT</p>
+                <h2>Featured <span>projects.</span></h2>
+                <p class="section-description">Small projects, meaningful learning, and continuous improvement.</p>
+            </div>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-top"><span>01 / PYTHON</span><span>↗</span></div>
+                    <div class="project-icon">＋</div>
+                    <h3>Python Calculator</h3>
+                    <p>A simple calculator application created to practise Python programming and basic operations.</p>
+                    <a href="https://github.com/muskaanshaik20/python-calculator" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+                </article>
+                <article class="project-card">
+                    <div class="project-top"><span>02 / PYTHON</span><span>↗</span></div>
+                    <div class="project-icon">▤</div>
+                    <h3>Student Management</h3>
+                    <p>A beginner-friendly application for managing student information and records.</p>
+                    <a href="https://github.com/muskaanshaik20/student-management-system" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+                </article>
+                <article class="project-card">
+                    <div class="project-top"><span>03 / PYTHON</span><span>↗</span></div>
+                    <div class="project-icon">✓</div>
+                    <h3>Python To-Do List</h3>
+                    <p>A task management project designed to practise lists, logic and Python fundamentals.</p>
+                    <a href="https://github.com/muskaanshaik20/python-todo-list" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+                </article>
+                <article class="project-card">
+                    <div class="project-top"><span>04 / PYTHON</span><span>↗</span></div>
+                    <div class="project-icon">☁</div>
+                    <h3>Weather Application</h3>
+                    <p>A Python application that retrieves weather information using an online service.</p>
+                    <a href="https://github.com/muskaanshaik20/python-weather-app" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contact">
+            <div class="container contact-content">
+                <p class="eyebrow">HAVE AN OPPORTUNITY?</p>
+                <h2>Let's build something<br><span>meaningful together.</span></h2>
+                <p>I'm looking forward to connecting, learning and growing.</p>
+                <div class="hero-actions">
+                    <a class="button primary" href="mailto:YOUR_EMAIL@example.com">Email Me ↗</a>
+                    <a class="button secondary" href="https://github.com/muskaanshaik20" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <a class="logo" href="#home">muskaan<span>.</span></a>
+            <p>Designed & built by Muskaan Shaik · © 2026</p>
+            <a href="#home">Back to top ↑</a>
         </div>
-    </section>
-
-    <section id="contact" class="section">
-        <h2>Contact <span>Me</span></h2>
-        <p>Let's connect and create something amazing!</p>
-        <div class="contact-links">
-            <a href="https://github.com/muskaanshaik20" target="_blank">GitHub</a>
-            <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
-        </div>
-    </section>
-
-    <footer>
-        <p>© 2026 Muskaan Shaik | All Rights Reserved</p>
     </footer>
 
     <script src="script.js"></script>
